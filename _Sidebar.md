@@ -1,1 +1,0 @@
-http://ninawh94.deviantart.com/art/Naruto-bus-trip-172846985
